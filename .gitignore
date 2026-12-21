@@ -2,5 +2,6 @@
 *.tfstate
 *.tfstate.*
 *.tfvars
-*.tfvars.json*.tfplan
+*.tfvars.json
+*.tfplan
 *.log
