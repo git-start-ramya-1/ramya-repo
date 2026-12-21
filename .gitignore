@@ -3,5 +3,7 @@
 *.tfstate.*
 *.tfvars
 *.tfvars.json
-*.tfplan
-*.log
+terraform.exe
+crash.log
+crash.*.log
+*.backup
