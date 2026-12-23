@@ -1,5 +1,5 @@
 output "file" {
-    value = local_file.filename
+    value = local_file.example.filename
 
   
 }

@@ -10,18 +10,16 @@ terraform {
     }
   }
   backend "s3" {
-    bucket = "ramya-bucket-devops"
+    bucket = "ramya-terraform-b1"
     key = "terraform-dev.tfstate"
-    region = "eu-north-1"
+    region = "ap-south-1"
     
   }
 }
 
 provider "aws" {
   # Configuration options
-  access_key = var.aws_access_key
-  secret_key = var.aws.secret_key
-  region = var.aws_region
+  region = "ap-south-1"
 
 }
 
